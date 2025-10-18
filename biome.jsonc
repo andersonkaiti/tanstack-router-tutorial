@@ -11,6 +11,9 @@
     "rules": {
       "style": {
         "noNonNullAssertion": "off"
+      },
+      "nursery": {
+        "useConsistentTypeDefinitions": "off"
       }
     }
   }
