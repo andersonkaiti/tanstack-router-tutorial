@@ -15,6 +15,9 @@ function RootComponent() {
         <Link className="[&.active]:font-bold" to="/about">
           About
         </Link>
+        <Link className="[&.active]:font-bold" to="/posts">
+          Posts
+        </Link>
       </nav>
 
       <hr />
