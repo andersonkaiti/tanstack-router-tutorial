@@ -19,7 +19,9 @@ function RootComponent() {
 
       <hr />
 
-      <Outlet />
+      <div className="p-2">
+        <Outlet />
+      </div>
 
       <TanStackRouterDevtools />
     </>
