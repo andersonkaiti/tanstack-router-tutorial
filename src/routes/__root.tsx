@@ -15,7 +15,13 @@ function RootComponent() {
         <Link className="[&.active]:font-bold" to="/about">
           About
         </Link>
-        <Link className="[&.active]:font-bold" to="/posts">
+        <Link
+          className="[&.active]:font-bold"
+          search={{
+            q: 'post1',
+          }}
+          to="/posts"
+        >
           Posts
         </Link>
       </nav>
